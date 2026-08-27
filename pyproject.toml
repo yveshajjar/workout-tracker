@@ -1,0 +1,19 @@
+[project]
+name = "workout-tracker"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Yves Hajjar", email = "yveshajjar62@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "flet[all]>=0.86.5",
+]
+
+[project.scripts]
+workout-tracker = "workout_tracker:main"
+
+[build-system]
+requires = ["uv_build>=0.12.5,<0.13.0"]
+build-backend = "uv_build"
